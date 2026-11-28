@@ -1,0 +1,39 @@
+#include<bits/stdc++.h>
+using namespace std;
+int main()
+{
+	string s1,s2;
+	cin>>s1;
+	cin>>s2;
+
+    long long i,j,counts=0;
+	if (s1.size() == s2.size())
+	{
+		
+
+		for (i=0; i<s1.size(); i++)
+		{
+            if (s1[i] == s2[s2.size()-(i+1)])
+            {
+                counts++;
+            }
+            
+		}
+		
+		if(counts == s1.size())
+		{
+		    cout<<"YES";
+		}
+		else
+		{
+		    cout<<"NO";
+		}
+	}
+
+    else
+    {
+        cout<<"NO";
+    }
+
+	return 0;
+}
