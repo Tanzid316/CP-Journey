@@ -1,0 +1,44 @@
+
+#include<bits/stdc++.h>
+using namespace std;
+
+int main()
+{
+    long long n,i,counts_A=0,counts_B=0;
+    cin>>n;
+    string s;
+    cin>>s;
+    
+    for (i=0; i<n; i++)
+    {
+        
+        if (s[i]=='A' || s[i] == 'D')
+        {
+            if (s[i]=='A')
+            {
+                counts_A++;
+            }
+            
+            else
+            {
+                counts_B++;
+            }
+        }
+        
+    }
+    
+    if (counts_A > counts_B)
+    {
+        cout<<"Anton";
+    }
+    else if(counts_B > counts_A)
+    {
+        cout<<"Danik";
+    }
+    else
+    {
+        cout<<"Friendship";
+    }
+
+    return 0;
+}
